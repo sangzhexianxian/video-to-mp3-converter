@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频转MP3转换器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 视频转MP3转换器</h1>
+            <p>轻松将视频文件转换为高质量MP3音频</p>
+        </header>
+
+        <main>
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-content">
+                    <div class="upload-icon">📁</div>
+                    <h3>拖放视频文件到这里</h3>
+                    <p>或</p>
+                    <label for="fileInput" class="file-label">选择文件</label>
+                    <input type="file" id="fileInput" accept="video/*" style="display: none;">
+                </div>
+            </div>
+
+            <div class="file-info" id="fileInfo" style="display: none;">
+                <h3>文件信息</h3>
+                <p><strong>文件名：</strong><span id="fileName"></span></p>
+                <p><strong>文件大小：</strong><span id="fileSize"></span></p>
+                <p><strong>类型：</strong><span id="fileType"></span></p>
+            </div>
+
+            <div class="conversion-section" id="conversionSection" style="display: none;">
+                <button id="convertBtn" class="convert-btn">开始转换</button>
+                <div class="progress-container" id="progressContainer" style="display: none;">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text" id="progressText">0%</div>
+                </div>
+            </div>
+
+            <div class="result-section" id="resultSection" style="display: none;">
+                <h3>转换完成！</h3>
+                <div class="download-area">
+                    <a id="downloadLink" class="download-btn" download>下载MP3文件</a>
+                </div>
+            </div>
+
+            <div class="error-message" id="errorMessage" style="display: none;"></div>
+        </main>
+
+        <footer>
+            <p>支持格式：MP4, AVI, MOV, WMV, FLV 等常见视频格式</p>
+            <p class="note">注意：转换过程在浏览器端完成，文件不会上传到服务器</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
